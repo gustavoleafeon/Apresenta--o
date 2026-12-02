@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    background: #f4f4f5;
+    color: #18181b;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    padding: 2rem;
+    text-align: center;
+}
+
+h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+button {
+    margin: 0.4rem;
+    padding: 0.7rem 1rem;
+    border: 0;
+    border-radius: 0.5rem;
+    background: #27272a;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+svg {
+    width: 1.2em;
+    height: 1.2em;
+    vertical-align: middle;
+}

@@ -1,0 +1,20 @@
+{
+  "name": "apresentacao",
+  "version": "1.0.0",
+  "description": "a academic project to show a library in node js",
+  "license": "ISC",
+  "author": "Gus",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "lucide": "^1.86.0"
+  },
+  "devDependencies": {
+    "vit": "^0.6.9",
+    "vite": "^8.4.1"
+  }
+}
