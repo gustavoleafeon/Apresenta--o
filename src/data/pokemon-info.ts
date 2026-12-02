@@ -30,6 +30,6 @@ export const pokemonInfo: Record<number, PokemonInfo> = {
   23: { nome: "Primeape Pindoriano", tipos: ["Lutador"] },
   24: { nome: "Annihilape Pindoriano", tipos: ["Lutador", "Fantasma"] },
   25: { nome: "Gebble", tipos: ["Preda", "Terra"] },
-  26: { nome: "Stotursoise", tipos: ["Pedra", "Terra"] },
+  26: { nome: "Stontoise", tipos: ["Pedra", "Terra"] },
   27: { nome: "Geoking", tipos: ["Pedra", "Terra"] },
 };

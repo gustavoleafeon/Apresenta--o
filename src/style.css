@@ -198,3 +198,150 @@ svg {
         flex-direction: column;
     }
 }
+
+.dex-toolbar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.filter-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    color: #713509;
+    font-weight: 700;
+}
+
+.filter-label {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.filter-field input,
+.filter-field select {
+    width: 100%;
+    min-height: 2.8rem;
+    border: 1px solid #eee1d4;
+    border-radius: 0.75rem;
+    padding: 0.65rem 0.8rem;
+    background: white;
+    color: #202020;
+    font: inherit;
+}
+
+.filter-field input:focus,
+.filter-field select:focus {
+    outline: 2px solid #f07819;
+    outline-offset: 2px;
+}
+
+.pokemon-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.shiny-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    border-radius: 999px;
+    padding: 0.25rem 0.55rem;
+    background: #fff0df;
+    color: #b75000;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.shiny-badge svg {
+    width: 1rem;
+    height: 1rem;
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    color: #666;
+    text-align: center;
+}
+
+.type-heading,
+.artwork-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #713509;
+}
+
+.type-heading {
+    font-weight: 700;
+}
+
+.artwork-heading {
+    margin: 2rem 0 0;
+}
+
+.artwork-grid {
+    margin-top: 1rem;
+}
+
+.artwork figcaption {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+}
+
+.icon-showcase {
+    margin-top: 3rem;
+    border-top: 1px solid #eee1d4;
+    padding: 2rem;
+    background: #fff3e7;
+}
+
+.icon-showcase h2 {
+    margin: 0 0 1.25rem;
+    color: #713509;
+    text-align: center;
+}
+
+.icon-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 0.75rem;
+    width: min(1100px, 100%);
+    margin: 0 auto;
+}
+
+.icon-tile {
+    display: flex;
+    min-height: 90px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border: 1px solid #eee1d4;
+    border-radius: 0.85rem;
+    background: white;
+    color: #f07819;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.icon-tile--on-orange {
+    border-color: #f07819;
+    background: #f07819;
+    color: white;
+}
+
+.icon-tile svg {
+    width: 1.8rem;
+    height: 1.8rem;
+}
+
+.home-link svg {
+    color: #f07819;
+}
