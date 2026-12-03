@@ -84,3 +84,4 @@ Os elementos com `data-lucide` são transformados em SVG por `createIcons`. As c
 - `src/style.css` — estilos da aplicação e dos ícones.
 - `src/data/pokemon.ts` — ordem e imagens dos Pokémon.
 - `src/data/pokemon-info.ts` — nomes, tipos e descrições dos Pokémon.
+  .
